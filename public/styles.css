@@ -1,13 +1,13 @@
 :root {
   color-scheme: dark;
-  --night: #11161a;
-  --deep-night: #090d11;
-  --panel: #1c252a;
-  --text: #eceddf;
-  --muted: #bcc7c6;
-  --accent: #f3a49a;
-  --accent-hover: #ffd0c9;
-  --line: #484f51;
+  --night: #17150e;
+  --deep-night: #100e08;
+  --panel: #272317;
+  --text: #faf1d6;
+  --muted: #cfc4a6;
+  --accent: #f9d65c;
+  --accent-hover: #ffe799;
+  --line: #5a5035;
   --serif: Georgia, "Times New Roman", serif;
   --sans: system-ui, sans-serif;
   --page: 74rem;
