@@ -27,8 +27,8 @@
       <stop offset="1" stop-color="#a5c9c4" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="window-glow">
-      <stop stop-color="#fc6653" stop-opacity=".74"/>
-      <stop offset="1" stop-color="#fc6653" stop-opacity="0"/>
+      <stop stop-color="#f9d65c" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#f9d65c" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="vignette">
       <stop offset=".45" stop-color="#0b111a" stop-opacity="0"/>
@@ -79,7 +79,7 @@
   <use href="#window" x="231" y="348" color="#151d24"/>
   <use href="#window" x="291" y="348" color="#151d24"/>
   <ellipse cx="495" cy="376" rx="76" ry="62" fill="url(#window-glow)"/>
-  <use href="#window" x="478" y="348" color="#fa7967"/>
+  <use href="#window" x="478" y="348" color="#f9d65c"/>
   <use href="#window" x="538" y="348" color="#151d24"/>
   <path d="M336 224h128v245H336z" fill="url(#facade)"/>
   <path d="M336 224h128v245H336z" fill="url(#brick)"/>
