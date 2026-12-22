@@ -1,0 +1,22 @@
+{
+  "name": "maplewood-academy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "lint": "eslint server.js test && html-validate public/index.html",
+    "format:check": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "eslint": "10.17.0",
+    "html-validate": "11.30.0",
+    "prettier": "3.10.3"
+  }
+}
