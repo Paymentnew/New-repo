@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hello World</title>
+    <style>
+      :root {
+        --background: #f6f4ef;
+        --foreground: #172a24;
+        --accent: #27614f;
+        --space: 1.5rem;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        background: var(--background);
+        color: var(--foreground);
+        font-family: system-ui, sans-serif;
+      }
+
+      main {
+        padding: var(--space);
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 calc(var(--space) / 2);
+        font-size: clamp(2.5rem, 8vw, 6rem);
+        line-height: 1.05;
+        letter-spacing: -0.05em;
+      }
+
+      p {
+        margin: 0;
+        color: var(--accent);
+        font-size: 1.125rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Hello, world!</h1>
+      <p>Welcome to the web.</p>
+    </main>
+  </body>
+</html>
