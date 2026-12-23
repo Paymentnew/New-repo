@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An unofficial Nike landing page concept about getting out and moving.">
+  <title>Nike — Made to Move</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171714;
+      --muted: #55554e;
+      --paper: #faf9f5;
+      --line: #d9d7cf;
+      --accent: #f34e32;
+      --hero: #ebe8de;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+    .shell { width: min(100% - 2rem, 76rem); margin-inline: auto; }
+
+    .site-header, .site-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1.25rem;
+    }
+
+    .wordmark {
+      font-size: 1.75rem;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.08em;
+      text-decoration: none;
+    }
+
+    .site-header nav a { font-size: 0.9rem; font-weight: 700; text-underline-offset: 0.25em; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(1.5rem, 4vw, 4rem);
+      padding: clamp(1.5rem, 5vw, 4.5rem);
+      background: var(--hero);
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.75rem, 7.5vw, 7rem);
+      font-weight: 900;
+      line-height: 0.88;
+      letter-spacing: -0.075em;
+      text-transform: uppercase;
+    }
+
+    .intro { max-width: 32ch; margin: 1.5rem 0; color: var(--muted); line-height: 1.55; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 0.85rem 1.2rem;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--ink);
+      color: var(--paper);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover { background: transparent; color: var(--ink); }
+    .shoe { display: block; width: 100%; height: auto; }
+
+    .site-footer {
+      margin-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .site-footer p { margin: 0; }
+
+    @media (max-width: 46rem) {
+      .hero { grid-template-columns: 1fr; }
+      .shoe { max-width: 28rem; margin-inline: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header shell" id="top">
+    <a class="wordmark" href="#top">NIKE</a>
+    <nav aria-label="Main navigation">
+      <a href="https://www.nike.com/">Visit Nike.com</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Everyday movement</p>
+        <h1 id="hero-title">Made to<br>move.</h1>
+        <p class="intro">A morning run, a walk around the block, or the long way home. Find a pair that fits how you move.</p>
+        <a class="button" href="https://www.nike.com/w/shoes-y7ok">Explore shoes <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <svg class="shoe" viewBox="0 0 520 360" aria-hidden="true" focusable="false">
+        <circle cx="278" cy="173" r="157" fill="var(--accent)"/>
+        <circle cx="278" cy="173" r="132" fill="none" stroke="var(--paper)" stroke-opacity=".55"/>
+        <ellipse cx="271" cy="299" rx="204" ry="18" fill="var(--ink)" opacity=".13"/>
+        <g transform="rotate(-12 260 205)" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path fill="var(--paper)" d="M56 220c7-13 22-19 47-23l86-14c25-4 45-17 63-40l27-34c8-10 20-12 28-3l27 32c12 14 33 19 50 12l35-15c15-6 24 3 29 19l24 73-32 24-360-4z"/>
+          <path fill="var(--ink)" d="M296 111l35 39c15 17 38 21 62 13l28-11-9-11-29 12c-18 6-35 2-48-12l-29-32c-3-4-7-4-10 2z"/>
+          <path fill="var(--accent)" d="M226 172l38-43 42 36-42 30-64 15-30-22z"/>
+          <path fill="var(--hero)" d="M416 165l31-12 25 74-79 17c5-33 12-60 23-79z"/>
+          <path fill="none" d="M58 220c37 4 77-5 112-32m83-37 28 9m-43 7 28 9m-43 7 25 7"/>
+          <path fill="var(--ink)" stroke="none" d="M284 209l100-29-75 42c-16 9-34 10-44 4-8-4-9-10-3-22 2 9 10 9 22 5z"/>
+          <path fill="var(--paper)" d="M56 220c65 19 157 23 265 14l151-14 4 18c2 11-7 19-18 21l-115 10c-120 11-236 0-280-13-14-4-19-17-7-36z"/>
+          <path fill="none" stroke-width="3" d="M78 245c71 15 174 21 263 12l110-10"/>
+        </g>
+      </svg>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p>Unofficial concept. Not affiliated with Nike.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
